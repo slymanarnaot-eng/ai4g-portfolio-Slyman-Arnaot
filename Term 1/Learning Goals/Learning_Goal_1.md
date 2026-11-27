@@ -1,7 +1,7 @@
 # Learning Goal 1
 
 **Title:**
-Conducting Effective Desk Research 
+Conducting Effective Desk Research - improving desk research skills 
 ---
 
 ## 1. What will you achieve?
