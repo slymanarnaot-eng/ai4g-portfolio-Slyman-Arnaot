@@ -87,40 +87,51 @@ Technical limitations of the MVP: Document the limitations and communicate impro
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:**  
 27-Nov-2026
-**Target completion date:**
+
+**Target completion date:**  
 End of the project
+
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1. Complete desk research | Collect, evaluate and document reliable academic and professional sources about deaf and hard-of-hearing communication, Dutch Sign Language (NGT), accessibility barriers in online meetings, and existing sign-language recognition technologies. | 18-Dec-2026 |
+| 2. Analyse and synthesise findings | Organise and cluster the research findings, identify recurring patterns, communication challenges, user needs and knowledge gaps. | 15-Jan-2027 |
+| 3. Finalise and communicate research findings | Develop three evidence-based personas, prepare a research summary and recommendations, and present the findings to the technical team. Translate the research insights into practical MVP requirements. | 12-Feb-2027 |
+| 4. Validate and evaluate the MVP | Investigate the developed software, conduct user testing with deaf and hard-of-hearing participants, analyse their feedback, and document recommendations for further improvement. | End of the project |
 
 ### Gantt chart
 
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
-
 ```mermaid
 gantt
-    title Learning Goal 1 - Timeline
+    title Learning Goal 1 - Desk Research Timeline
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
     section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    Define research scope and questions       :a1, 2026-11-27, 4d
+    Collect academic and professional sources :a2, after a1, 10d
+    Evaluate and organise research sources    :a3, after a2, 7d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Analyse
+    Cluster findings and identify themes      :b1, 2026-12-21, 7d
+    Identify user needs and knowledge gaps    :b2, after b1, 5d
+    Develop three evidence-based personas     :b3, after b2, 10d
 
-    section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    section Communicate
+    Prepare research summary and recommendations :c1, after b3, 7d
+    Present findings to technical team        :c2, after c1, 2d
+    Translate findings into MVP requirements  :c3, after c2, 7d
+
+    section Validate
+    Prepare testing plan and contact participants :d1, 2027-02-15, 14d
+    Investigate and evaluate the MVP           :d2, 2027-03-01, 10d
+    Conduct user testing and collect feedback  :d3, after d2, 14d
+    Analyse feedback and identify improvements :d4, after d3, 7d
+    Document final recommendations             :d5, after d4, 7d
 ```
+
+*Note: The validation dates are provisional and depend on when the MVP is ready and when participants are available. The timeline will be adjusted to the actual project schedule.*
 
 ---
 
@@ -130,4 +141,8 @@ _Update this as you go through Term 2. Short entries are fine - but date them._
 
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| 27-Nov-2026 | Defined the research focus and scope of Learning Goal 1, including deaf and hard-of-hearing communication needs, NGT, accessibility barriers in online meetings, and existing sign-language recognition technologies. | Starting the Explore phase. Establishing the research direction and identifying relevant topics and sources. |
+| 01-Dec-2026 | Started identifying organisations in Leiden related to deafness and sign language to find potential experts, communities and organisations that could support the SignBridge project. | Mapping relevant organisations and potential contacts. Continuing desk research and collecting reliable academic and professional sources. |
+| | | |
+| | | |
+| | | |
