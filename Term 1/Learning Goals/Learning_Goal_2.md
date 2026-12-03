@@ -65,16 +65,16 @@ Differences of opinion: Listen to other perspectives and focus on our shared pro
 
 ## 5. Timeline
 
-**Start date:** 2027-02-01
+**Start date:** 2026-12-03
 
-**Target completion date:** 2027-02-26
+**Target completion date:** 2027-01-15
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 | Complete the IBM course and earn the digital credential. | 2027-02-05 |
-| 2 | Understand and summarise the five areas of the AI Essentials Framework. | 2027-02-12 |
-| 3 | Apply the framework to SignBridge in a team discussion. | 2027-02-19 |
-| 4 | Document team decisions and reflect on my collaboration skills. | 2027-02-26 |
+| 1 | Complete the IBM course and earn the digital credential. | 2026-12-10 |
+| 2 | Understand and summarise the five areas of the AI Essentials Framework. | 2026-12-17 |
+| 3 | Apply the framework to SignBridge and discuss it with my teammates. | 2027-01-08 |
+| 4 | Document team decisions and reflect on my collaboration skills. | 2027-01-15 |
 
 ### Gantt chart
 
@@ -84,24 +84,24 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Complete IBM course           :a1, 2027-02-01, 4d
-    Study AI Essentials Framework :a2, 2027-02-05, 7d
+    section Learn
+    Complete IBM course           :a1, 2026-12-03, 7d
+    Study AI Essentials Framework :a2, 2026-12-10, 7d
 
     section Apply
-    Connect framework to SignBridge :b1, 2027-02-12, 4d
-    Discuss with project team       :b2, 2027-02-17, 3d
+    Apply framework to SignBridge :b1, 2026-12-17, 14d
+    Discuss with project team     :b2, 2027-01-04, 5d
 
-    section Reflect
-    Document team decisions       :c1, 2027-02-20, 3d
-    Reflect and evaluate progress :c2, 2027-02-23, 4d
+    section Finish
+    Document team decisions       :c1, 2027-01-09, 3d
+    Reflect and evaluate progress :c2, 2027-01-12, 4d
 ```
 
 ---
 
 ## 6. Progress log
 
-_Update this as you go through Term 2. Short entries are fine, but remember to include the date._
+_Update this as you go through the minor. Short entries are fine, but remember to include the date._
 
 | Date | What I did | Where I am now |
 |---|---|---|
