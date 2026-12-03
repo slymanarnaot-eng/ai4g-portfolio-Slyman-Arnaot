@@ -91,44 +91,46 @@ Technical limitations of the MVP: Document the limitations and communicate impro
 27-Nov-2026
 
 **Target completion date:**  
-End of the project
+15-Jan-2027
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1. Find information | Find useful articles, studies and websites about deaf people, NGT, communication problems and existing sign language technology. | December 2026 |
-| 2. Understand the research | Read the information, write down the most important findings and identify the main problems and needs of users. | January 2027 |
-| 3. Prepare the findings | Create three personas based on the research and share the main findings with my team. | February 2027 |
-| 4. Test and improve | When the MVP is ready, test it with users, collect their feedback and write down what could be improved. | End of the project |
+| 1. Find information | Find and evaluate useful articles, studies and websites about deaf communication, NGT, accessibility problems and existing sign-language technologies. Contact relevant organisations and experts. | 10-Dec-2026 |
+| 2. Understand the research | Analyse the collected information, organise the findings, identify common patterns and understand the main problems and needs of users. | 20-Dec-2026 |
+| 3. Prepare and share findings | Create three evidence-based personas and present the main research findings and recommendations to the technical team. | 05-Jan-2027 |
+| 4. Test and improve | If the MVP is ready, test it with real users, collect feedback and document recommendations for improvement. If it is not ready, prepare the testing plan and document what still needs to be validated. | 15-Jan-2027 |
 
 ### Gantt chart
 
 ```mermaid
 gantt
-    title Learning Goal 1 - Timeline
+    title Learning Goal 1 - Effective Desk Research
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
     section Research
-    Find and read useful sources       :a1, 2026-11-27, 21d
+    Find and evaluate sources       :a1, 2026-11-27, 14d
+    Contact organisations and experts :a2, 2026-11-27, 14d
 
     section Analyse
-    Write down the main findings       :a2, after a1, 14d
+    Organise and cluster findings   :b1, 2026-12-11, 10d
 
-    section Share
-    Create three personas and discuss findings :a3, after a2, 14d
+    section Communicate
+    Develop three evidence-based personas :c1, 2026-12-21, 8d
+    Present findings to technical team     :c2, 2026-12-29, 8d
 
-    section Testing
-    Test the MVP and collect feedback  :a4, after a3, 21d
-    Write down possible improvements   :a5, after a4, 7d
+    section Validate
+    Test MVP and collect user feedback    :d1, 2027-01-06, 7d
+    Document feedback and recommendations :d2, 2027-01-13, 3d
 ```
 
-*The timeline is a rough plan. Some dates may change depending on the project and when the MVP is ready.*
+*The timeline is a working plan. Some activities may change depending on the project progress, availability of participants and when the MVP is ready.*
 
 ---
 
 ## 6. Progress log
 
-_Update this as you go through Term 2. Short entries are fine - but date them._
+_Update this as you go through the minor. Short entries are fine, but remember to include the date._
 
 | Date | What I did | Where I am now |
 |---|---|---|
