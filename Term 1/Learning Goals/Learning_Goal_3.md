@@ -43,19 +43,17 @@ Reading Plato will also help me practise analysing complex ideas, questioning di
 **People:**
 
 - Project teammates: Discuss philosophical and ethical questions about AI and exchange different perspectives.
-- Project coach or teacher: Provide feedback on my ability to develop and communicate critical arguments.
+
 
 **Tools & software:**
 
-- Plato's *The Republic*.
+- Plato's *The Republic* book. 
 - A notebook or Google Docs for reading notes and reflections.
-- Google Scholar for exploring related philosophical and ethical discussions.
+
 
 **Data & resources:**
 
 - Plato's *The Republic*.
-- Learning materials from the AI for Good minor.
-- Research about responsible AI, fairness and ethical technology.
 - Findings from the SignBridge project.
 
 **Possible obstacles, and what I will do about them:**
