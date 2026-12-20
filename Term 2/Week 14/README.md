@@ -73,7 +73,7 @@ I also started developing a research structure to compare their features, streng
 
   I applied these concepts to SignBridge and reconsidered how AI could support the new learning application, particularly through visual sign recognition, performance assessment and personalized learning.
 
-- **Goal 3: Dutch Communication Skills**
+- **Goal 3: Developing Critical and Ethical Thinking Through Philosophy**
 
   I did not make significant progress on this learning goal this week. My main focus was on SignBridge's UX development, research preparation and AI design.
 
